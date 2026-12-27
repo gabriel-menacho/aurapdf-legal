@@ -11,7 +11,7 @@ AuraPDF ("the app") is a PDF reader developed by Gabriel Menacho ("we", "us"). T
 
 ## The short version
 
-- You can use AuraPDF without an account. Your PDFs, notes and reading data stay on your device unless you sign in and turn on sync.
+- You can use AuraPDF without an account. Your PDFs never leave your device. If you sign in and turn on sync, only a small backup of your library details, notes and reading data is stored, never the PDF files.
 - We have no ads, no analytics SDKs and no tracking. We do not sell your data or share it with data brokers.
 - Every connection the app makes uses HTTPS.
 - You can delete your account and your synced data from inside the app at any time.
@@ -29,10 +29,10 @@ Everything below is optional. Each item is sent only when you use the feature it
 
 ### If you turn on sync
 
-- **Library content.** The PDFs you sync, their file and folder names and structure, bookmarks, highlights, drawings and notes.
+- **Library content.** File and folder names and structure, file details (a fingerprint of the file, its size, page count, author and year), bookmarks, highlights, drawings and notes. **The PDF files themselves are never uploaded.**
 - **Reading activity.** Your last page, reading sessions and reading streak.
 
-This data is stored so you can use it on your other devices. You can remove a file from the cloud at any time, and deleting your account deletes all of it.
+This data is a backup: if you reinstall the app or use a new device, you sign in, get your library back, and add your PDFs again to reattach your notes. Deleting your account deletes all of it.
 
 ### If you buy or restore a purchase
 
@@ -58,7 +58,7 @@ We use these service providers, which process data only on our behalf:
 
 | Provider | What it does | Data |
 | --- | --- | --- |
-| Supabase | Accounts, sync and file storage | Email, name, account ID, library content, reading activity |
+| Supabase | Accounts and sync | Email, name, account ID, library content, reading activity |
 | RevenueCat | In-app purchases | Account ID, purchase history |
 | Sentry | Crash reports | Crash data and diagnostics |
 | Apple and Google | Sign-in and app store purchases | As described in their own privacy policies |
@@ -72,8 +72,7 @@ We use these service providers, which process data only on our behalf:
 
 ## Deleting your data
 
-- **Remove a file from the cloud:** from the file's options in the app.
-- **Delete your account:** **Settings > Account > Delete account**. This deletes every synced file and all your account data from our servers.
+- **Delete your account:** **Settings > Account > Delete account**. This deletes your synced library data and all your account data from our servers.
 - **Crash reports:** turn them off in **Settings > Privacy**.
 
 You can also ask us to delete or export your data by writing to the address below.
